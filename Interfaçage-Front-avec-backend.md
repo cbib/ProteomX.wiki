@@ -14,3 +14,7 @@ Execution
 1. BE sauvegarde le dataframe resultant
 1. BE output le chemin vers le dataframe sauvegardé au format CSV ET le chemin vers le fichier descriptif des échantillons exclus
 
+
+Principes d'interface : 
+* les sorties sont au format json
+* les données sont au format CSV
