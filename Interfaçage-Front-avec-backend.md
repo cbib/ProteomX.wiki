@@ -9,7 +9,7 @@ Execution
 1. BE génère le mapping 
 1. BE lance l'analyse de QC 
 1. BE fait les QC protéines / échantillons  en utilisant les groupes pour déterminer si une protéine doit être exclue 
-1. BE sauvegarde dans un fichier la list des échantillons exclus 
+1. BE sauvegarde dans un fichier la liste des échantillons exclus 
 1. BE lance l'analyse stat
 1. BE sauvegarde le dataframe resultant
 1. BE output le chemin vers le dataframe sauvegardé au format CSV ET le chemin vers le fichier descriptif des échantillons exclus
