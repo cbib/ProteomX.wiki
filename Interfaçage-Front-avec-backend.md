@@ -1,0 +1,16 @@
+Initialisation : 
+1. Front sauvegarde le fichier xlsx sur le serveur 
+1. Front lance le script principal de génération de configuration en précisant : 1) chemin du fichier 
+1. BE vérifie si le fichier excel est correct SINON retour du script indique erreur 
+1. BE extrait les colonnes et output les intitulés de colonne au front 
+
+Execution 
+1. Front lance le script principal de génération de configuration en précisant toutes les informations de mapping, espèces et le flag `--run`  
+1. BE génère le mapping 
+1. BE lance l'analyse de QC 
+1. BE fait les QC protéines / échantillons  en utilisant les groupes pour déterminer si une protéine doit être exclue 
+1. BE sauvegarde les échantillons exclus 
+1. BE lance l'analyse stat
+1. BE sauvegarde le dataframe resultant
+1. BE output le chemin vers le dataframe sauvegardé au format CSV ET le chemin vers le fichier descriptif des échantillons exclus
+
