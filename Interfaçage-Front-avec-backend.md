@@ -2,6 +2,7 @@ Initialisation :
 1. Front sauvegarde le fichier xlsx sur le serveur 
 1. Front lance le script principal de génération de configuration en précisant : 1) chemin du fichier 
 1. BE vérifie si le fichier excel est correct SINON retour du script indique erreur 
+1. BE convertie le fichier xls en csv. 
 1. BE extrait les colonnes et output les intitulés de colonne au front 
 
 Execution 
