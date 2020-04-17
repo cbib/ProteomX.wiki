@@ -2,9 +2,12 @@ Initialisation :
 1. Front sauvegarde le fichier xlsx sur le serveur 
 1. Front lance le script principal de génération de configuration en précisant : (1) chemin du fichier xlsx (2) chemin du fichier de config à charger (3) chemin du fichier d'erreur produit par le script (4) chemin du fichier csv exporté (5) chemin du json contenant les erreurs produit par le script
  Script : check_and_export_to_csv.py
-1. BE convertie le fichier xls en csv. 
-1. BE vérifie si le fichier excel est correct SINON retour du script indique erreur 
-1. BE extrait les colonnes et output les intitulés de colonne au front 
+1. BE :
+1. 1. charge le fichier xlsx
+1. 1. vérifie si le fichier excel est correct SINON retour du script indique les erreurs
+1. 1. extrait les colonnes et output les intitulés de colonne au front 
+1. 1. export le fichier au format csv
+
 
 Execution 
 1. Front lance le script principal de génération de configuration en précisant toutes les informations de mapping, espèces et le flag `--run`  
