@@ -51,7 +51,7 @@ Filters can be applied by discarding certain values (to_discard), by keeping som
 Set `column_id` to json null if there is no column or  no filters to apply.
 
 * **`unique_peptides`**: Proteins are inferred from the presence of a set of peptides. Some peptides are found in only 
-one protein : they are qualified of `unique peptides` of the protein. To ensure the robustness of the result, it is 
+one protein : they are described as `unique peptides` of the protein. To ensure the robustness of the result, it is 
 recommended to keep proteins that are defined by at least 2 unique peptides.
     * **`column_id`** (str): name of the column to use for subsetting data. Proteome Discoverer : `# Unique peptides`
 	* **`to_discard`**: list of values (str or int) to DISCARD. Remove rows where these values are found in the appropriate column (defined with the column_id). Typical values : 0 and 1
