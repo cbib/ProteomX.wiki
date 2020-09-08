@@ -1,0 +1,29 @@
+# Proteome Discoverer format
+
+For Proteome Discoverer 2.3 / 2.4
+
+
+* Coverage : The percentage of the sequence covered by identifications from the included searches.
+* \# Peptides: Total number of distinct peptide sequences identified for the protein.
+* \# PSMs: Total number of Peptide-Spectrum Matches (MS/MS spetra) from all included searches.
+* \# Unique Peptides: Total number of distinct peptide sequences unique for the protein group. 
+* \# Protein groups: The number of protein groups the protein belongs to.
+* \# AAs: Length of the protein sequence
+* Contaminant : True (or 1) if the protein belongs to a contaminant bank (example: keratin, bovine protein from culture 
+medium), False (or 0) 
+* MW [kDa]: Molecular weight of the protein
+* calc. pI: Isolelectric point calculated for the protein.
+* Score Sequest HT: Score calculated at protein level: sum of score from corresponding peptides
+* \# Peptides (by Search Engine): Number of distinct peptide sequences identified for the protein by each search engine
+* Abundance Ratio: Ratio are calculated from the median of normalized intensities in each group.
+* Abundance Ratio Adj. P-Value: p-values are calculated from a background based ANOVA test. P-value is adjusted by 
+Benjamini-Hochberg correction for the False Discoverey Rate. Importantly, the Background Based ANOVA, correctly assumes 
+that most protein abundances usually do not change in response to any one stimulus. This method automatically determines
+ the range of protein ratios that are essentially constant between conditions and then tests each protein ratio against 
+ the median and variance derived from this background population. Because this hypothesis test is robust, you might use 
+ it if the number of identified proteins is large enough (several hundred) or the number of replicates is small (below five).
+* Abundance Ratio Variability [%]: Shows the variability of the ratios calculated as the median absolute deviation divided 
+by the median fold change.
+* Abundances (Grouped): Shows the abundance values of the sample groups
+* Abundances (Grouped) CV [%]: Shows the coefficient of variation of the abundance values of the sample in a sample group, normalized to the group’s mediane abundance.
+* Modifications
